@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   EnemyType: 2
   Name: "\uB5A0\uB3CC\uC774 \uB55C\uC7A5\uC774"
-  NormalSprite: {fileID: 21300000, guid: d5db8701c71ffcb4899646860755f523, type: 3}
+  NormalSprite: {fileID: 21300000, guid: 3cda7a3af83f4fd40ba7b3174306b7c3, type: 3}
   ChargingSprite: {fileID: 0}
   SpawnTurn: 30
   Reward: 5

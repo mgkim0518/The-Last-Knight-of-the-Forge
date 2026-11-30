@@ -39,6 +39,7 @@ public class EnemyViewer : MonoBehaviour, IPointerClickHandler
         this.enemy = enemy;
         this.manager = manager;
         int enemyNum = (int)enemy.Data.EnemyType;
+        typeIcon.sprite = typeGlyphs[enemyNum];
         hpBar.maxValue = enemy.MaxHP;
     }
 
