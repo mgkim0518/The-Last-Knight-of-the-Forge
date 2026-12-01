@@ -26,6 +26,7 @@ public class EnemyViewer : MonoBehaviour, IPointerClickHandler
     [Header("연출용 색상")]
     [SerializeField] private Color highlightColor;
     [SerializeField] private Color healColor;
+    [SerializeField, Range(0f, 1f)] private float previewAlpha = 0.5f;
 
     [Header("임시")]
     [SerializeField] private Text hpLabel;
@@ -68,14 +69,14 @@ public class EnemyViewer : MonoBehaviour, IPointerClickHandler
         if (slot.Equals(-1))
         {
             Color c = bodyRenderer.color;
-            c.a = 0.5f;
+            c.a = previewAlpha;
             bodyRenderer.color = c;
 
             Color s = shieldRenderer.color;
-            s.a = 0.5f;
+            s.a = previewAlpha;
             shieldRenderer.color = s;
 
-            infoGroup.alpha = 0.5f;
+            infoGroup.alpha = previewAlpha;
 
             if (enemy.IsFirstAppearance)
             {

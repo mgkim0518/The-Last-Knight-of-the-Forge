@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 33fa14f4ddd1c394f9ec7c1d7ce5a0ad
+guid: d15a5d5b5c4318349a38f83d6b8dc827
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7394500471482101223
-    second: Enemy_Ranged_0
+      213: 3955286889052108484
+    second: Enemy_Ranged_B_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -139,7 +139,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Enemy_Ranged_0
+      name: Enemy_Ranged_B_0
       rect:
         serializedVersion: 2
         x: 0
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7ed2626400b8e9660800000000000000
-      internalID: 7394500471482101223
+      spriteID: 4c6f5b6387004e630800000000000000
+      internalID: 3955286889052108484
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Enemy_Ranged_0: 7394500471482101223
+      Enemy_Ranged_B_0: 3955286889052108484
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

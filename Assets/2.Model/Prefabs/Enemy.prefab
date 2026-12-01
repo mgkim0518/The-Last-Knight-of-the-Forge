@@ -397,6 +397,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: b9e98eae3ba489f439e79920fa124656, type: 3}
   highlightColor: {r: 1, g: 0.7019608, b: 0.36078432, a: 1}
   healColor: {r: 0.33773577, g: 1, b: 0.44676712, a: 1}
+  previewAlpha: 0.4
   hpLabel: {fileID: 106258075673790894}
 --- !u!1 &3645411123965732810
 GameObject:
