@@ -543,6 +543,7 @@ public class TurnManager : MonoBehaviour
     public void GotoTitle()
     {
         SaveNotDebugged();
+        InitGame();
         OnReturnToTitle?.Invoke();
     }
     #endregion
