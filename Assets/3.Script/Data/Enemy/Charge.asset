@@ -16,7 +16,7 @@ MonoBehaviour:
   Name: 
   NormalSprite: {fileID: 21300000, guid: 86d1d1a6450df774a9079bf88f91eaf2, type: 3}
   ChargingSprite: {fileID: 21300000, guid: 393791b79b78d1f4d9bb8724ff7f2064, type: 3}
-  SpawnTurn: 199
+  SpawnTurn: 60
   Reward: 10
   SpawnWeight: 6
   Act: {fileID: 11400000, guid: 648540ddb00d12949b765191c7893a0a, type: 2}

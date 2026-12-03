@@ -70,6 +70,7 @@ public class Menu : MonoBehaviour
     private void Restart()
     {
         CloseMenu();
+        manager.SaveNotDebugged();
         manager.InitGame();
     }
 }

@@ -28,8 +28,10 @@ public class RandomManager : MonoBehaviour
         return System.Guid.NewGuid().GetHashCode();
     }
 
+#if UNITY_EDITOR
     private void OnGUI()
     {
         GUI.Label(new Rect(10, 10, 300, 20), $"Seed: {CurrentSeed}");
     }
+#endif
 }

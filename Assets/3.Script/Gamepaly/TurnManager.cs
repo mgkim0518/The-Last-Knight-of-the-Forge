@@ -542,6 +542,7 @@ public class TurnManager : MonoBehaviour
 
     public void GotoTitle()
     {
+        SaveNotDebugged();
         OnReturnToTitle?.Invoke();
     }
     #endregion
@@ -561,10 +562,7 @@ public class TurnManager : MonoBehaviour
             turn_survived = state.Turn - 1;
             OnStateChanged?.Invoke();
             isGameOver = true;
-            if (!state.IsDebugUsed)
-            {
-                record.TrySave(state.CalcScore(), state.Turn - 1, state.Kills);
-            }
+            SaveNotDebugged();
             OnGameOver?.Invoke(turn_survived, state.Kills); 
             return;
         }
@@ -606,6 +604,14 @@ public class TurnManager : MonoBehaviour
         }
 
         return atkRange;
+    }
+
+    public void SaveNotDebugged()
+    {
+        if (!state.IsDebugUsed)
+        {
+            record.TrySave(state.CalcScore(), state.Turn - 1, state.Kills);
+        }
     }
 
 #if UNITY_EDITOR
