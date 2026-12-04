@@ -37,4 +37,10 @@ public class GameOverUI : MonoBehaviour
         gameOverPanel.SetActive(false);
         manager.InitGame();
     }
+
+    public void ToTitleButton()
+    {
+        gameOverPanel.SetActive(false);
+        manager.GotoTitle();
+    }
 }

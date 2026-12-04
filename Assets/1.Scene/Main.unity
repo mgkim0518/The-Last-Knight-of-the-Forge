@@ -15077,9 +15077,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 889328402}
-        m_TargetAssemblyTypeName: TurnManager, Assembly-CSharp
-        m_MethodName: GotoTitle
+      - m_Target: {fileID: 1626867205}
+        m_TargetAssemblyTypeName: GameOverUI, Assembly-CSharp
+        m_MethodName: ToTitleButton
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
